@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Allow: /img/
+Allow: /script.js
+Allow: /style.css
+
+# Lokasi Sitemap Anda
+Sitemap: https://danajayamotor.com/sitemap.xml

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yamaha Danajaya Motor | Katalog Resmi Terlengkap</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="nav-container">
+        <img src="img/logo-yamaha.png" alt="Logo Yamaha" class="logo-img">
+        <div class="logo-text">
+            <span class="brand-name">DANAJAYA MOTOR</span>
+            <span class="tagline">Melayani Penjualan Seluruh Bali</span>
+        </div>
+    </div>
+</header>
+
+    <main class="container">
+        <h1 class="title">Koleksi Motor Yamaha Terbaru</h1>
+
+        <section class="filter-section">
+            <div class="filter-group">
+                <span>Kategori:</span>
+                <button class="filter-btn active" onclick="filterData('All', this)">Semua</button>
+                <button class="filter-btn" onclick="filterData('Maxi', this)">Maxi</button>
+                <button class="filter-btn" onclick="filterData('Classy', this)">Classy</button>
+                <button class="filter-btn" onclick="filterData('Matic', this)">Matic</button>
+                <button class="filter-btn" onclick="filterData('Sport', this)">Sport</button>
+                <button class="filter-btn" onclick="filterData('Off-Road', this)">Off-Road</button>
+                <button class="filter-btn" onclick="filterData('Moped', this)">Moped</button>
+            </div>
+        </section>
+
+        <div id="motor-list" class="grid-container">
+            <p style="text-align: center; grid-column: 1/-1; padding: 50px; color: #666;">
+                Sedang memuat katalog motor...
+            </p>
+        </div>
+    </main>
+    <div id="modalDetail" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal()">&times;</span>
+        <div id="modal-body">
+            </div>
+    </div>
+</div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+    <footer>
+    <div class="footer-grid">
+        <div class="footer-section">
+            <h4>DANAJAYA MOTOR</h4>
+            <p>Dealer Resmi Yamaha yang melayani penjualan unit motor baru dengan proses cepat, angsuran ringan, dan layanan seluruh wilayah Bali.</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>PARTNER PEMBIAYAAN</h4>
+            <div class="partner-container">
+                <img src="img/logo-baf.png" alt="Logo BAF" class="logo-partner">
+                <p style="font-size: 0.75rem; margin-top: 10px; color: #a0aec0;">Didukung oleh Bussan Auto Finance (BAF)</p>
+            </div>
+        </div>
+
+        <div class="footer-section">
+            <h4>WILAYAH CAKUPAN</h4>
+            <div class="kabupaten-list">
+                <ul>
+                    <li>📍 Denpasar</li>
+                    <li>📍 Badung</li>
+                    <li>📍 Gianyar</li>
+                    <li>📍 Tabanan</li>
+                </ul>
+                <ul>
+                    <li>📍 Buleleng</li>
+                    <li>📍 Karangasem</li>
+                    <li>📍 Jembrana</li>
+                    <li>📍 Klungkung</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-section">
+            <h4>KONTAK KAMI</h4>
+            <ul>
+                <li>🏠 Jl. Bypass Ngurah Rai, Bali</li>
+                <li>📱 WA: 0812-xxxx-xxxx</li>
+                <li>⏰ Sen - Sab: 08.00 - 17.00</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        &copy; 2026 PT. Danajaya Motor Bali. Seluruh Bali Kami Layani.
+    </div>
+</footer>
+</body>
+</html>
